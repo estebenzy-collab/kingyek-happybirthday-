@@ -1,0 +1,121 @@
+<h1>🎉 Happy Birthday Kingyek 🎉</h1>
+
+<p class="message">
+
+  Wishing you a day filled with love, laughter, and endless joy 💖  
+
+  May this new year bring you success, happiness, and blessings ✨
+
+</p>
+
+<div class="balloons">
+
+  🎈 🎈 🎈 🎈 🎈 🎈 🎈 🎈
+
+</div>
+
+<audio autoplay loop>
+
+  <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3" type="audio/mpeg">
+
+</audio>
+
+<div class="confetti"></div>
+
+<style>
+
+body {
+
+  margin: 0;
+
+  font-family: 'Poppins', sans-serif;
+
+  text-align: center;
+
+  background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+
+  color: white;
+
+  overflow: hidden;
+
+}
+
+h1 {
+
+  font-size: 3em;
+
+  margin-top: 40px;
+
+  animation: glow 2s infinite alternate;
+
+}
+
+.message {
+
+  font-size: 1.4em;
+
+  margin: 20px;
+
+}
+
+.balloons {
+
+  font-size: 2.5em;
+
+  margin-top: 20px;
+
+  animation: float 3s infinite ease-in-out;
+
+}
+
+/* Glow */
+
+@keyframes glow {
+
+  from { text-shadow: 0 0 10px #fff; }
+
+  to { text-shadow: 0 0 25px #ff1493; }
+
+}
+
+/* Floating balloons */
+
+@keyframes float {
+
+  0% { transform: translateY(0); }
+
+  50% { transform: translateY(-25px); }
+
+  100% { transform: translateY(0); }
+
+}
+
+/* Confetti */
+
+.confetti::before {
+
+  content: "🎊 🎉 🎊 🎉 🎊 🎉 🎊 🎉 🎊 🎉 🎊 🎉";
+
+  position: absolute;
+
+  width: 100%;
+
+  top: -10%;
+
+  left: 0;
+
+  font-size: 2em;
+
+  animation: fall 5s linear infinite;
+
+}
+
+@keyframes fall {
+
+  0% { top: -10%; }
+
+  100% { top: 110%; }
+
+}
+
+</style>
